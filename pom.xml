@@ -73,12 +73,6 @@
             <version>1.4.1</version>
             <scope>test</scope>
         </dependency>
-        <dependency>
-            <groupId>com.nordbank</groupId>
-            <artifactId>nordbank</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
-            <scope>test</scope>
-        </dependency>
     </dependencies>
 
     <build>
