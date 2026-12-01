@@ -1,0 +1,8 @@
+services:
+  postgres:
+      image: postgres:17
+      environment:
+        POSTGRES_DB: nordbank
+        POSTGRES_USER: nordbank
+        POSTGRES_PASSWORD: nordbank #local only
+      ports: ["5432:5432"]

@@ -1,0 +1,8 @@
+spring:
+    application.name: nordbank
+    jpa:
+      open-in-view: false # avoid lazy loading in the web layer
+      hibernate.ddl-auto: validate # Flyway owns the schema, Hibernate only checks
+    management:
+      endpoints.web.exposure.include: health, info, prometheus # TODO: ?
+
